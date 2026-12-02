@@ -2,7 +2,7 @@ package orm
 
 import (
 	"fmt"
-	"gorm.io/driver/sqlite"
+	"github.com/glebarez/sqlite" // pure-Go driver: no cgo/C compiler needed
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"
 	"time"
